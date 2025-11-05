@@ -1,0 +1,22 @@
+[project]
+name = "evals-vs-users"
+version = "0.1.0"
+description = "Can behavioral signals can provide complementary information to LLM-as-a-judge evals?"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.72.0",
+    "datasets>=4.4.0",
+    "datetime>=5.5",
+    "dotenv>=0.9.9",
+    "gradio>=5.49.1",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "openai>=2.7.1",
+    "pandas>=2.3.3",
+    "pathlib>=1.0.1",
+    "polars>=1.35.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.1.2",
+    "vadersentiment>=3.3.2",
+]
